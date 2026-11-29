@@ -12,6 +12,7 @@ You can deploy Harbor on Kubernetes via helm to make it highly available. In thi
 - Highly available ingress controller (Harbor does not manage the external endpoint)
 - Highly available PostgreSQL 9.6+ (Harbor does not handle the deployment of HA of database)
 - Highly available Redis (Harbor does not handle the deployment of HA of Redis)
+  - Harbor does not support Redis Cluster; use a standalone Redis or Redis Sentinel. TLS (rediss, rediss+sentinel) is supported with server-certificate verification only; mTLS is not supported.
 - PVC that can be shared across nodes or external object storage
   - See [Architecture](#architecture), but to allow harbor to scale, each function/component needs to be able to read/write to a shared persistent volume.
 
