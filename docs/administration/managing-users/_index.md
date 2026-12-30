@@ -18,7 +18,7 @@ Starting with Harbor v2.16.0, system administrators can also define custom proje
 Besides project roles, there are two system-level roles:
 
 * **Harbor system administrator**: "Harbor system administrator" has the most privileges. In addition to the privileges mentioned above, "Harbor system administrator" can also list all projects, set an ordinary user as administrator, delete users and set vulnerability scan policy for all images. The public project "library" is also owned by the administrator.
-* **Anonymous**: When a user is not logged in, the user is considered as an "Anonymous" user. An anonymous user has no access to private projects and has read-only access to public projects.
+* **Anonymous**: When a user is not logged in, the user is considered as an "Anonymous" user. An anonymous user has no access to private or internal projects and has read-only access to public projects.
 
 For full details of the permissions of the different roles, see [User Permissions By Role](user-permissions-by-role.md).
 
