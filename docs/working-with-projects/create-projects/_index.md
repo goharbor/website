@@ -5,9 +5,10 @@ weight: 20
 
 A project in Harbor contains all repositories of an application. Images cannot be pushed to Harbor before a project is created. Role-Based Access Control (RBAC) is applied to projects, so that only users with the appropriate roles can perform certain operations.
 
-There are two types of project in Harbor:
+There are three types of project in Harbor:
 
 * **Public**: Any user can pull images from this project. This is a convenient way for you to share repositories with others.
+* **Internal**: Any authenticated user can pull images from this project. Anonymous users cannot access the project. This is a convenient way to share repositories with all users of your Harbor instance while keeping them hidden from unauthenticated visitors.
 * **Private**: Only users who are members of the project can pull images
 
 {{< note >}}
@@ -24,9 +25,9 @@ Log in to Harbor with a Harbor administrator or project administrator account.
 
 1. Go to **Projects** and click **New Project**.
 1. Provide a name for the project.
-1. (Optional) Check the **Public** check box to make the project public.
+1. (Optional) Select the **Access Level** for the project.
 
-    If you set the project to **Public**, any user can pull images from this project. If you leave the project set to **Private**, only users who are members of the project can pull images. You can toggle projects from public to private, or the reverse, at any moment after you create the project.
+    If you set the project to **Public**, any user can pull images from this project. If you set the project to **Internal**, any authenticated user can pull images from this project, but anonymous users cannot. If you leave the project set to **Private**, only users who are members of the project can pull images. You can change the access level of a project at any moment after you create the project.
 
     ![create project](../../img/new-create-project.png)
 
